@@ -1,0 +1,5 @@
+1|Memorias del subsuelo|Fiodor Dostoievski|1864|Resentimiento y aislamiento
+2|Crimen y castigo|Fiodor Dostoievski|1866|Culpa
+3|La metamorfosis|Franz Kafka|1915|Alienacion
+4|El proceso|Franz Kafka|1925|Absurdo y burocracia
+5|La nausea|Jean-Paul Sartre|1938|Vacio existencial
